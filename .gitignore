@@ -1,0 +1,54 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+.dev.vars
+
+# generated / downloaded media
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ts
+*.m3u8
+
+# pipeline output and scratch directories
+song/media/
+img/
+test/
+ref/
+clips/
+frames/
+out/
+dist/
+build/
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+
+# model weights and caches
+*.safetensors
+*.ckpt
+*.pth
+*.onnx
+.cache/
+
+# tooling state
+.wrangler/
+falsetup/
+*.log
+.DS_Store
